@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishal Gadekar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="nav">
+    <div class="nav-brand">VISHAL GADEKAR</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO — tall scroll container so video scrubs with scroll -->
+  <section id="hero">
+    <div id="hero-sticky">
+      <video id="hero-video" muted playsinline preload="auto">
+        <source src="hero.webm" type="video/webm">
+      </video>
+      <div class="hero-vignette"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Developer &amp; AI Engineer</p>
+        <h1 class="hero-name">
+          <span class="name-line">VISHAL</span>
+          <span class="name-line">GADEKAR</span>
+        </h1>
+        <p class="hero-tagline">A NEW CHAPTER BEGINS.</p>
+        <a href="#about" class="hero-btn">Explore Work</a>
+      </div>
+
+      <div class="scroll-hint">
+        <div class="scroll-line-wrap"><div class="scroll-line-inner"></div></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label reveal-up">01 — About</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-headline reveal-up">
+            Driven by<br>precision.<br>Defined by<br>speed.
+          </h2>
+        </div>
+        <div class="about-right">
+          <p class="reveal-up">
+            I build intelligent AI systems and full-stack applications that
+            solve real-world problems. From RAG pipelines and ML models to
+            production-ready APIs, every project is engineered with the same
+            obsession over precision that defines championship performance.
+          </p>
+          <p class="reveal-up">
+            Based in Chhatrapati Sambhajinagar. B.Tech in Electronics &amp; Computer
+            Engineering — passionate about AI, Machine Learning, and building
+            things that matter. Available for full-time opportunities.
+          </p>
+          <div class="about-stats">
+            <div class="stat reveal-up">
+              <span class="stat-num">4+</span>
+              <span class="stat-label">Years of Engineering</span>
+            </div>
+            <div class="stat reveal-up">
+              <span class="stat-num">7+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat reveal-up">
+              <span class="stat-num">2×</span>
+              <span class="stat-label">SIH Qualified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section id="expertise">
+    <div class="section-inner">
+      <div class="section-label reveal-up">02 — Expertise</div>
+      <div class="skills-cols">
+
+        <div class="skills-col">
+          <h3 class="skills-cat reveal-up">AI &amp; Machine Learning</h3>
+          <div class="skill reveal-up" data-pct="90">
+            <div class="skill-meta"><span>Python / Data Science</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="85">
+            <div class="skill-meta"><span>Scikit-learn / TensorFlow</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="78">
+            <div class="skill-meta"><span>RAG / LLM Systems</span><span class="skill-pct">78%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="75">
+            <div class="skill-meta"><span>Generative AI / Gemini</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <h3 class="skills-cat reveal-up">Full-Stack Dev</h3>
+          <div class="skill reveal-up" data-pct="88">
+            <div class="skill-meta"><span>FastAPI / Python Backend</span><span class="skill-pct">88%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="82">
+            <div class="skill-meta"><span>HTML / CSS / JavaScript</span><span class="skill-pct">82%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="78">
+            <div class="skill-meta"><span>MongoDB / SQL</span><span class="skill-pct">78%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="85">
+            <div class="skill-meta"><span>Git / GitHub</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <h3 class="skills-cat reveal-up">Tools &amp; Design</h3>
+          <div class="skill reveal-up" data-pct="80">
+            <div class="skill-meta"><span>Streamlit / Data Viz</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="75">
+            <div class="skill-meta"><span>TailwindCSS / React</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="72">
+            <div class="skill-meta"><span>Three.js / WebGL</span><span class="skill-pct">72%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill reveal-up" data-pct="68">
+            <div class="skill-meta"><span>Figma / UI Prototyping</span><span class="skill-pct">68%</span></div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="section-inner">
+      <div class="section-label reveal-up">03 — Selected Work</div>
+
+      <div class="work-list">
+
+        <div class="work-item reveal-up">
+          <div class="work-num">01</div>
+          <div class="work-body">
+            <h3 class="work-title">Automated MCQ Abstractor &amp; Puzzle Generator</h3>
+            <p class="work-desc">AI-powered educational platform that auto-generates MCQs, crossword puzzles, and summaries from PDF documents using NLP and Generative AI. Role-based dashboards for Admin, Mentor, and Student modules.</p>
+            <div class="work-tags">
+              <span>Python</span><span>FastAPI</span><span>Gemini API</span>
+            </div>
+          </div>
+          <a href="#" class="work-link">View →</a>
+        </div>
+
+        <div class="work-item reveal-up">
+          <div class="work-num">02</div>
+          <div class="work-body">
+            <h3 class="work-title">Customer Support RAG System</h3>
+            <p class="work-desc">Retrieval-Augmented Generation system combining semantic search and LLMs for context-aware customer support. Built with embedding-based retrieval, vector databases, and intelligent response pipelines.</p>
+            <div class="work-tags">
+              <span>Python</span><span>RAG</span><span>LLMs</span>
+            </div>
+          </div>
+          <a href="#" class="work-link">View →</a>
+        </div>
+
+        <div class="work-item reveal-up">
+          <div class="work-num">03</div>
+          <div class="work-body">
+            <h3 class="work-title">AI-Powered Navigation System</h3>
+            <p class="work-desc">Intelligent navigation platform with smart route optimization, voice-assisted guidance, real-time obstacle detection, traffic analysis, and weather-based travel insights powered by AI.</p>
+            <div class="work-tags">
+              <span>Python</span><span>AI</span><span>FastAPI</span>
+            </div>
+          </div>
+          <a href="#" class="work-link">View →</a>
+        </div>
+
+        <div class="work-item reveal-up">
+          <div class="work-num">04</div>
+          <div class="work-body">
+            <h3 class="work-title">Recruitment Management System</h3>
+            <p class="work-desc">Full-stack platform automating end-to-end recruitment workflows — candidate registration, application tracking, interview scheduling, and analytics. Scalable enterprise architecture with REST API backend.</p>
+            <div class="work-tags">
+              <span>FastAPI</span><span>MongoDB</span><span>Python</span>
+            </div>
+          </div>
+          <a href="#" class="work-link">View →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner contact-inner">
+      <div class="section-label reveal-up">04 — Contact</div>
+      <h2 class="contact-headline reveal-up">
+        Let's build<br>something great.
+      </h2>
+      <a href="mailto:gadekar.vishal08@gmail.com" class="contact-email reveal-up">gadekar.vishal08@gmail.com</a>
+      <div class="contact-social reveal-up">
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">Twitter / X</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span>Vishal Gadekar © 2026</span>
+      <span>Built with Three.js</span>
+    </div>
+  </footer>
+
+  <!-- Lenis smooth scroll — used by all high-end Three.js portfolios -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
